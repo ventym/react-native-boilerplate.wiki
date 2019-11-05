@@ -2,6 +2,7 @@
 demo application react-native
 
 ## Screenshots
+[[images/curiosity-photo.png]]
 
 ## Application details
 - Base: react-native (with hooks)

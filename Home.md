@@ -1,6 +1,8 @@
 # react-native-boilerplate
 demo application react-native
 
+## Screenshots
+
 ## Application details
 - Base: react-native (with hooks)
 - State manager: redux, redux-thunk, typescript-fsa, immer
